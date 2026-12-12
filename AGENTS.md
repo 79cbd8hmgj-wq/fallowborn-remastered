@@ -2,6 +2,17 @@
 
 Guidance for AI coding agents working in this repository. Read this before editing anything.
 
+## Remastered repository scope
+
+This copy is maintained independently in `79cbd8hmgj-wq/fallowborn-remastered`.
+The owner-approved [Remastered development policy](docs/remastered/DEVELOPMENT.md)
+governs authorization and integration for this repository only. The pinned vanilla
+reference and audit plan are in [P0 foundation](docs/remastered/P0-foundation.md).
+All upstream engineering, licensing, test-authoring, compatibility, and versioning
+rules below remain applicable except where the remaster policy expressly supersedes
+upstream commit/push authorization or deployment assumptions. Never write to
+upstream repositories or deploy to upstream services.
+
 ## Project overview
 
 **Fallowborn** — a grand-strategy dynasty saga for the browser. You start as a
@@ -298,13 +309,15 @@ through the i18n layer — but leave the version, changelog, and catalogs for th
 else that conflicts is genuine overlapping content (same code or design doc edited twice); that
 needs real merge judgment, not a workflow rule.
 
-Commit authorization is scoped to the changes currently in view when the owner asks. After that
-commit is complete, leave any later fixes, follow-ups, or newly produced changes uncommitted unless
-the owner explicitly asks for another commit; an earlier commit request is never standing permission
-to keep committing subsequent work.
+For this remaster, the owner grants standing authorization to commit and push
+approved development batches and their bounded corrective follow-ups, run CI,
+create necessary development branches, and maintain project documentation and issues.
+This does not authorize unapproved major gameplay decisions or unrelated changes.
+See [Remastered development policy](docs/remastered/DEVELOPMENT.md) for scope and gates.
 
-Pushing is a separate step — commit when asked to commit; only push when asked to push (a push
-to `main` auto-deploys play.fallowborn.com).
+Push only to this remaster repository under the standing authorization above.
+Integration does not authorize public deployment; upstream deployment references
+are historical documentation, not remaster deployment targets.
 
 ## Architecture
 
